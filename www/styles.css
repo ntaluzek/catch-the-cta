@@ -1,0 +1,217 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body {
+    font-family: sans-serif;
+    max-width: 640px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background: #1a1a2e;
+    color: white;
+}
+
+h1 {
+    color: #00aaff;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #00aaff;
+    margin: 0;
+    font-size: 18px;
+}
+
+h3 {
+    color: #aaa;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 8px 0;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #00aaff;
+    background: #16213e;
+    color: white;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #00aaff;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #00aaff;
+    background: #16213e;
+    color: white;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%2300aaff' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    cursor: pointer;
+}
+
+select:focus {
+    outline: none;
+    border-color: #00aaff;
+    box-shadow: 0 0 0 2px rgba(0, 170, 255, 0.2);
+}
+
+option {
+    background: #16213e;
+    color: white;
+}
+
+.settings-btn {
+    background: none;
+    border: 1px solid #00aaff;
+    color: #00aaff;
+}
+
+.back-btn {
+    background: none;
+    border: 1px solid #00aaff;
+    color: #00aaff;
+}
+
+#key-section {
+    margin-bottom: 24px;
+}
+
+.small {
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 8px;
+}
+
+#global-status {
+    margin-top: 12px;
+    color: #aaa;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Station blocks */
+.station-block {
+    background: #16213e;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.station-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.branch {
+    font-size: 12px;
+    color: #aaa;
+    font-weight: normal;
+}
+
+.refresh-btn {
+    width: auto;
+    padding: 8px 16px;
+    font-size: 13px;
+    margin: 0;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.column {
+    background: #0f1120;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.arrival {
+    border-left: 3px solid #00aaff;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border-radius: 0 4px 4px 0;
+    background: #16213e;
+}
+
+.mins {
+    font-size: 22px;
+    font-weight: bold;
+    color: #00aaff;
+}
+
+.arr-time {
+    font-size: 11px;
+    color: #aaa;
+}
+
+.status {
+    font-size: 11px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.no-trains {
+    color: #555;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.arrival.clickable {
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.arrival.clickable:active {
+    background: #1e2d50;
+}
+
+.arrival.expanded {
+    border-left-color: #00ffaa;
+}
+
+.arrival-main {
+    display: flex;
+    flex-direction: column;
+}
+
+.tap-hint {
+    font-size: 10px;
+    color: #555;
+    margin-top: 2px;
+}
+
+.arrival.expanded .tap-hint {
+    display: none;
+}
+
+#walking-pace {
+    padding: 20px 0px;
+}

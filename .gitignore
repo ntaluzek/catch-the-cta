@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Android build outputs
+android/
+
+# Android local config (machine specific)
+android/local.properties
+android/key.properties
+
+# Keystore (IMPORTANT - never commit this)
+*.keystore
+*.jks
+
+# Capacitor generated (can be regenerated with npx cap add android)
+android/app/src/main/assets/public/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+npm-debug.log*
+*.log

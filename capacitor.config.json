@@ -1,0 +1,10 @@
+{
+  "appId": "com.github.ntaluzek.catchthecta",
+  "appName": "Catch the CTA",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTA Blue Line Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="settings.js" defer></script>
+    <script src="stationData.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Catch the CTA</h1>
+        <nav>
+            <a href="index.html">
+                <button class="back-btn">Back</button>
+            </a>
+        </nav>
+    </header>
+
+    <div id="key-section">
+        <p class="small">Enter your CTA Train Tracker API key. It will be saved on your device.</p>
+        <input type="text" id="api-key-input" placeholder="CTA API Key" />
+        <button onclick="saveKey()">Save Key</button>
+    </div>
+    <div id="global-status"></div>
+
+    <div class="station-select">
+        <h2>Home Station</h2>
+        <select id="home-station-select"></select>
+    </div>
+    <div class="station-select">
+        <h2>Away Station</h2>
+        <select id="destination-station-select"></select>
+    </div>
+
+    <div id="walking-pace">
+        <h2>Walking Pace</h2>
+        <p>Enter your normal walking pace, as minutes per mile (20 is average).</p>
+        <input type="number" id="walking-pace-input" placeholder="Minutes per mile" min="1" max="40" step="1" />
+    </div>
+
+</body>
+
+</html>
